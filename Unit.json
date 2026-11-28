@@ -40,6 +40,18 @@
       ]
     }
   },
+  "Enemy": {
+    "Zombie": {
+      "Name": "Zombie",
+      "Stats": {
+        "Health": 10,
+        "Speed": 12
+      },
+      "Animation": {
+        "Walk": "rbxassetid://73263185295687"
+      }
+    }
+  },
   "Name": {
     "UnitType": {
       "AOE": "AOE",
