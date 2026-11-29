@@ -11,7 +11,8 @@
       "Distance":5,
       "Type": [],
       "Animation": {
-        "Idle": "rbxassetid://88681192262769"
+        "Idle": "rbxassetid://88681192262769",
+        "Attack": "rbxassetid://72561773873012"
       },
       "Upgrade": [
         {
