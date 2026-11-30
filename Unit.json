@@ -66,8 +66,12 @@
     "Keybind": {
       "X": "X",
       "R": "R",
-      "ButtonL2": "L2",
-      "ButtonB": "B"
+      "Q": "Q",
+      "E": "E",
+      "ButtonX": "X",
+      "ButtonR2": "R2",
+      "ButtonY": "Y",
+      "ButtonA": "A"
     }
   },
   "Priority": {
