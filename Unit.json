@@ -92,5 +92,11 @@
       "Godly": 7,
       "Exclusive": 8
     }
+  },
+  "Assets": {
+    "Image": {
+      "Coin": "rbxassetid://76762040918241",
+      "Gem": "rbxassetid://72918998679055"
+    }
   }
 }
