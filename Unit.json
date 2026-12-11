@@ -53,6 +53,18 @@
       }
     }
   },
+  "Map": {
+    "Crossroads": {
+      "Name": "Crossroads",
+      "Wave": {},
+      "Difficulty": [
+        {"Name": "Easy","Reward":[{"Coin":100}]},
+        {"Name": "Normal","Reward":[{"Coin":200}]},
+        {"Name": "Hard","Reward":[{"Coin":300}]},
+        {"Name": "Crazy","Reward":[{"Coin":600}]}
+      ]
+    }
+  },
   "Name": {
     "UnitType": {
       "AOE": "AOE",
