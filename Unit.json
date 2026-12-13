@@ -58,10 +58,10 @@
       "Name": "Crossroads",
       "Wave": {},
       "Difficulty": [
-        {"Name": "Easy","Image":"","Reward":[{"Coin":100}]},
-        {"Name": "Normal","Image":"","Reward":[{"Coin":200}]},
-        {"Name": "Hard","Image":"","Reward":[{"Coin":300}]},
-        {"Name": "Crazy","Image":"","Reward":[{"Coin":600}]}
+        {"Name": "Easy","Image":"","Reccommended":"Common","Reward":[{"Name":"Coin","Quantity":100}]},
+        {"Name": "Normal","Image":"","Reccommended":"Uncommon","Reward":[{"Name":"Coin","Quantity":200}]},
+        {"Name": "Hard","Image":"","Reccommended":"Rare","Reward":[{"Name":"Coin","Quantity":300}]},
+        {"Name": "Crazy","Image":"","Reccommended":"Epic","Reward":[{"Name":"Coin","Quantity":600}]}
       ]
     }
   },
