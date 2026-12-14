@@ -56,12 +56,14 @@
   "Map": {
     "Crossroads": {
       "Name": "Crossroads",
-      "Wave": {},
+      "Wave": [
+        [{"Name":"Zombie","Quantity":5,"Per":1,"Wait":1}]
+      ],
       "Difficulty": [
         {"Name": "Easy","Image":"","Reccommended":"Common","Reward":[{"Name":"Coin","Quantity":100}]},
         {"Name": "Normal","Image":"","Reccommended":"Uncommon","Reward":[{"Name":"Coin","Quantity":200}]},
-        {"Name": "Hard","Image":"","Reccommended":"Rare","Reward":[{"Name":"Coin","Quantity":300}]},
-        {"Name": "Crazy","Image":"","Reccommended":"Epic","Reward":[{"Name":"Coin","Quantity":600}]}
+        {"Name": "Hard","Image":"","Reccommended":"Epic","Reward":[{"Name":"Coin","Quantity":300}]},
+        {"Name": "Crazy","Image":"","Reccommended":"Legendary","Reward":[{"Name":"Coin","Quantity":600}]}
       ]
     }
   },
