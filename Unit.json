@@ -101,83 +101,89 @@
   "Map": {
     "Crossroads": {
       "Name": "Crossroads",
-  "Wave": [
-    [
-      {"Name": "Zombie", "Quantity": 6, "Per": 1.2, "Wait": 1, "Way": 1, "Level": 1.0}
-    ],
-    [
-      {"Name": "Zombie", "Quantity": 10, "Per": 1.0, "Wait": 1, "Way": 1, "Level": 1.0}
-    ],
-    [
-      {"Name": "Zombie", "Quantity": 8, "Per": 1.0, "Wait": 1, "Way": 1, "Level": 1.05},
-      {"Name": "FastZombie", "Quantity": 4, "Per": 0.7, "Wait": 4.5, "Way": 1, "Level": 1.05}
-    ],
-    [
-      {"Name": "FastZombie", "Quantity": 12, "Per": 0.65, "Wait": 1, "Way": 1, "Level": 1.1}
-    ],
-    [
-      {"Name": "Zombie", "Quantity": 8, "Per": 1.0, "Wait": 1, "Way": 1, "Level": 1.15},
-      {"Name": "Skeleton", "Quantity": 6, "Per": 0.9, "Wait": 6, "Way": 1, "Level": 1.15}
-    ],
-    [
-      {"Name": "Skeleton", "Quantity": 10, "Per": 0.85, "Wait": 1, "Way": 1, "Level": 1.2},
-      {"Name": "FastZombie", "Quantity": 8, "Per": 0.6, "Wait": 5, "Way": 1, "Level": 1.2}
-    ],
-    [
-      {"Name": "Skeleton", "Quantity": 12, "Per": 0.8, "Wait": 1.5, "Way": 1, "Level": 1.25}
-    ],
-    [
-      {"Name": "FastZombie", "Quantity": 16, "Per": 0.55, "Wait": 1, "Way": 1, "Level": 1.3},
-      {"Name": "Skeleton", "Quantity": 10, "Per": 0.8, "Wait": 4, "Way": 1, "Level": 1.3}
-    ],
-    [
-      {"Name": "Skeleton", "Quantity": 12, "Per": 0.75, "Wait": 1, "Way": 1, "Level": 1.35},
-      {"Name": "GiantZombie", "Quantity": 3, "Per": 3.0, "Wait": 6, "Way": 1, "Level": 1.35}
-    ],
-    [
-      {"Name": "Skeleton", "Quantity": 15, "Per": 0.7, "Wait": 1, "Way": 1, "Level": 1.4},
-      {"Name": "GiantZombie", "Quantity": 5, "Per": 2.5, "Wait": 7, "Way": 1, "Level": 1.4}
-    ],
-    [
-      {"Name": "FastZombie", "Quantity": 20, "Per": 0.5, "Wait": 1, "Way": 1, "Level": 1.45},
-      {"Name": "Skeleton", "Quantity": 14, "Per": 0.7, "Wait": 5, "Way": 1, "Level": 1.45}
-    ],
-    [
-      {"Name": "Skeleton", "Quantity": 16, "Per": 0.7, "Wait": 1, "Way": 1, "Level": 1.5},
-      {"Name": "GiantZombie", "Quantity": 7, "Per": 2.2, "Wait": 6, "Way": 1, "Level": 1.5}
-    ],
-    [
-      {"Name": "GiantZombie", "Quantity": 10, "Per": 2.0, "Wait": 1.5, "Way": 1, "Level": 1.55}
-    ],
-    [
-      {"Name": "FastZombie", "Quantity": 24, "Per": 0.45, "Wait": 1, "Way": 1, "Level": 1.6},
-      {"Name": "GiantZombie", "Quantity": 8, "Per": 1.8, "Wait": 5.5, "Way": 1, "Level": 1.6}
-    ],
-    [
-      {"Name": "Skeleton", "Quantity": 20, "Per": 0.6, "Wait": 1, "Way": 1, "Level": 1.65},
-      {"Name": "GiantZombie", "Quantity": 10, "Per": 1.8, "Wait": 6, "Way": 1, "Level": 1.65}
-    ],
-    [
-      {"Name": "FastZombie", "Quantity": 25, "Per": 0.45, "Wait": 1, "Way": 1, "Level": 1.7},
-      {"Name": "GiantZombie", "Quantity": 11, "Per": 1.6, "Wait": 4.5, "Way": 1, "Level": 1.7}
-    ],
-    [
-      {"Name": "GiantZombie", "Quantity": 14, "Per": 1.6, "Wait": 1, "Way": 1, "Level": 1.75},
-      {"Name": "Skeleton", "Quantity": 22, "Per": 0.55, "Wait": 6, "Way": 1, "Level": 1.75}
-    ],
-    [
-      {"Name": "GiantZombie", "Quantity": 15, "Per": 1.5, "Wait": 1, "Way": 1, "Level": 1.8},
-      {"Name": "FastZombie", "Quantity": 25, "Per": 0.4, "Wait": 5, "Way": 1, "Level": 1.8}
-    ],
-    [
-      {"Name": "Skeleton", "Quantity": 25, "Per": 0.5, "Wait": 1, "Way": 1, "Level": 1.85},
-      {"Name": "GiantZombie", "Quantity": 16, "Per": 1.5, "Wait": 5, "Way": 1, "Level": 1.85}
-    ],
-    [
-      {"Name": "GiantZombie", "Quantity": 10, "Per": 1.8, "Wait": 1, "Way": 1, "Level": 1.9},
-      {"Name": "ZombieKing", "Quantity": 1, "Per": 1, "Wait": 10, "Way": 1, "Level": 1.0}
-    ]
-  ]
+      "Wave": [
+        [
+          {"Name": "Zombie", "Quantity": 6, "Per": 1.2, "Wait": 1, "Way": 1, "Level": 1.0}
+        ],
+        [
+          {"Name": "Zombie", "Quantity": 10, "Per": 1.0, "Wait": 1, "Way": 1, "Level": 1.0}
+        ],
+        [
+          {"Name": "Zombie", "Quantity": 8, "Per": 1.0, "Wait": 1, "Way": 1, "Level": 1.05},
+          {"Name": "FastZombie", "Quantity": 4, "Per": 0.7, "Wait": 4.5, "Way": 1, "Level": 1.05}
+        ],
+        [
+          {"Name": "FastZombie", "Quantity": 12, "Per": 0.65, "Wait": 1, "Way": 1, "Level": 1.1}
+        ],
+        [
+          {"Name": "Zombie", "Quantity": 8, "Per": 1.0, "Wait": 1, "Way": 1, "Level": 1.15},
+          {"Name": "Skeleton", "Quantity": 6, "Per": 0.9, "Wait": 6, "Way": 1, "Level": 1.15}
+        ],
+        [
+          {"Name": "Skeleton", "Quantity": 10, "Per": 0.85, "Wait": 1, "Way": 1, "Level": 1.2},
+          {"Name": "FastZombie", "Quantity": 8, "Per": 0.6, "Wait": 5, "Way": 1, "Level": 1.2}
+        ],
+        [
+          {"Name": "Skeleton", "Quantity": 12, "Per": 0.8, "Wait": 1.5, "Way": 1, "Level": 1.25}
+        ],
+        [
+          {"Name": "FastZombie", "Quantity": 16, "Per": 0.55, "Wait": 1, "Way": 1, "Level": 1.3},
+          {"Name": "Skeleton", "Quantity": 10, "Per": 0.8, "Wait": 4, "Way": 1, "Level": 1.3}
+        ],
+        [
+          {"Name": "Skeleton", "Quantity": 12, "Per": 0.75, "Wait": 1, "Way": 1, "Level": 1.35},
+          {"Name": "GiantZombie", "Quantity": 3, "Per": 3.0, "Wait": 6, "Way": 1, "Level": 1.35}
+        ],
+        [
+          {"Name": "Skeleton", "Quantity": 15, "Per": 0.7, "Wait": 1, "Way": 1, "Level": 1.4},
+          {"Name": "GiantZombie", "Quantity": 5, "Per": 2.5, "Wait": 7, "Way": 1, "Level": 1.4}
+        ],
+        [
+          {"Name": "FastZombie", "Quantity": 20, "Per": 0.5, "Wait": 1, "Way": 1, "Level": 1.45},
+          {"Name": "Skeleton", "Quantity": 14, "Per": 0.7, "Wait": 5, "Way": 1, "Level": 1.45}
+        ],
+        [
+          {"Name": "Skeleton", "Quantity": 16, "Per": 0.7, "Wait": 1, "Way": 1, "Level": 1.5},
+          {"Name": "GiantZombie", "Quantity": 7, "Per": 2.2, "Wait": 6, "Way": 1, "Level": 1.5}
+        ],
+        [
+          {"Name": "GiantZombie", "Quantity": 10, "Per": 2.0, "Wait": 1.5, "Way": 1, "Level": 1.55}
+        ],
+        [
+          {"Name": "FastZombie", "Quantity": 24, "Per": 0.45, "Wait": 1, "Way": 1, "Level": 1.6},
+          {"Name": "GiantZombie", "Quantity": 8, "Per": 1.8, "Wait": 5.5, "Way": 1, "Level": 1.6}
+        ],
+        [
+          {"Name": "Skeleton", "Quantity": 20, "Per": 0.6, "Wait": 1, "Way": 1, "Level": 1.65},
+          {"Name": "GiantZombie", "Quantity": 10, "Per": 1.8, "Wait": 6, "Way": 1, "Level": 1.65}
+        ],
+        [
+          {"Name": "FastZombie", "Quantity": 25, "Per": 0.45, "Wait": 1, "Way": 1, "Level": 1.7},
+          {"Name": "GiantZombie", "Quantity": 11, "Per": 1.6, "Wait": 4.5, "Way": 1, "Level": 1.7}
+        ],
+        [
+          {"Name": "GiantZombie", "Quantity": 14, "Per": 1.6, "Wait": 1, "Way": 1, "Level": 1.75},
+          {"Name": "Skeleton", "Quantity": 22, "Per": 0.55, "Wait": 6, "Way": 1, "Level": 1.75}
+        ],
+        [
+          {"Name": "GiantZombie", "Quantity": 15, "Per": 1.5, "Wait": 1, "Way": 1, "Level": 1.8},
+          {"Name": "FastZombie", "Quantity": 25, "Per": 0.4, "Wait": 5, "Way": 1, "Level": 1.8}
+        ],
+        [
+          {"Name": "Skeleton", "Quantity": 25, "Per": 0.5, "Wait": 1, "Way": 1, "Level": 1.85},
+          {"Name": "GiantZombie", "Quantity": 16, "Per": 1.5, "Wait": 5, "Way": 1, "Level": 1.85}
+        ],
+        [
+          {"Name": "GiantZombie", "Quantity": 10, "Per": 1.8, "Wait": 1, "Way": 1, "Level": 1.9},
+          {"Name": "ZombieKing", "Quantity": 1, "Per": 1, "Wait": 10, "Way": 1, "Level": 1.0}
+        ]
+      ],
+      "Difficulty": [
+        {"Name": "Easy","Image":"","Reccommended":"Common","Reward":[{"Name":"Coin","Quantity":100}]},
+        {"Name": "Normal","Image":"","Reccommended":"Uncommon","Reward":[{"Name":"Coin","Quantity":200}]},
+        {"Name": "Hard","Image":"","Reccommended":"Epic","Reward":[{"Name":"Coin","Quantity":300}]},
+        {"Name": "Crazy","Image":"","Reccommended":"Legendary","Reward":[{"Name":"Coin","Quantity":600}]}
+      ]
     }
   },
   "Name": {
