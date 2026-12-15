@@ -45,8 +45,18 @@
     "Zombie": {
       "Name": "Zombie",
       "Stats": {
-        "Health": 10,
+        "Health": 15,
         "Speed": 12
+      },
+      "Animation": {
+        "Walk": "rbxassetid://73263185295687"
+      }
+    },
+    "FastZombie": {
+      "Name": "Fast Zombie",
+      "Stats": {
+        "Health": 10,
+        "Speed": 16
       },
       "Animation": {
         "Walk": "rbxassetid://73263185295687"
@@ -57,7 +67,8 @@
     "Crossroads": {
       "Name": "Crossroads",
       "Wave": [
-        [{"Name":"Zombie","Quantity":5,"Per":1,"Wait":1,"Way":1,"Level":1}]
+        [{"Name":"Zombie","Quantity":6,"Per":1,"Wait":1,"Way":1,"Level":1}],
+        [{"Name":"Zombie","Quantity":10,"Per":1,"Wait":1,"Way":1,"Level":1}]
       ],
       "Difficulty": [
         {"Name": "Easy","Image":"","Reccommended":"Common","Reward":[{"Name":"Coin","Quantity":100}]},
