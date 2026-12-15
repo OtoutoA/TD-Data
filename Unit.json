@@ -178,8 +178,14 @@
           {"Name": "ZombieKing", "Quantity": 1, "Per": 1, "Wait": 10, "Way": 1, "Level": 1.0}
         ]
       ],
+      "Sky": {
+        "Name": "Crossroads",
+        "Property": {
+          
+        }
+      },
       "Difficulty": [
-        {"Name": "Easy","Image":"","Reccommended":"Common","Reward":[{"Name":"Coin","Quantity":100}]},
+        {"Name": "Easy","Image":"rbxassetid://133624341730455","Reccommended":"Common","Reward":[{"Name":"Coin","Quantity":100}]},
         {"Name": "Normal","Image":"","Reccommended":"Uncommon","Reward":[{"Name":"Coin","Quantity":200}]},
         {"Name": "Hard","Image":"","Reccommended":"Epic","Reward":[{"Name":"Coin","Quantity":300}]},
         {"Name": "Crazy","Image":"","Reccommended":"Legendary","Reward":[{"Name":"Coin","Quantity":600}]}
