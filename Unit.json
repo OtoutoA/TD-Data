@@ -47,7 +47,7 @@
       "Reward": 15,
       "Stats": {
         "Health": 20,
-        "Speed": 12
+        "Speed": 6
       },
       "Animation": {
         "Walk": "rbxassetid://73263185295687"
@@ -58,7 +58,7 @@
       "Reward": 20,
       "Stats": {
         "Health": 15,
-        "Speed": 20
+        "Speed": 10
       },
       "Animation": {
         "Walk": "rbxassetid://73263185295687"
@@ -69,7 +69,7 @@
       "Reward": 35,
       "Stats": {
         "Health": 100,
-        "Speed": 17
+        "Speed": 8
       },
       "Animation": {
         "Walk": "rbxassetid://87777736060664"
@@ -80,7 +80,7 @@
       "Reward": 80,
       "Stats": {
         "Health": 600,
-        "Speed": 10
+        "Speed": 8
       },
       "Animation": {
         "Walk": "rbxassetid://73263185295687"
@@ -91,7 +91,7 @@
       "Reward": 1200,
       "Stats": {
         "Health": 12000,
-        "Speed": 8
+        "Speed": 7
       },
       "Animation": {
         "Walk": "rbxassetid://73263185295687"
