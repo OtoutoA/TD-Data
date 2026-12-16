@@ -39,6 +39,46 @@
         [{"Range":8,"Fill":0,"Color":[255,255,255]}],
         [{"Range":10,"Fill":0,"Color":[255,255,255]}]
       ]
+    },
+    "Bacon": {
+      "Name": "Bacon",
+      "Image": "rbxassetid://0",
+      "Rarity": "Common",
+      "Tradable": true,
+      "Sellable": true,
+      "Value": 25,
+      "Max": 12,
+      "Distance": 6,
+      "Type": [],
+      "Animation": {
+        "Idle": "rbxassetid://88681192262769",
+        "Attack": "rbxassetid://72561773873012"
+      },
+      "Upgrade": [
+        {
+          "Cost": 110,
+          "Damage": 10,
+          "Cooldown": 0.45,
+          "Range": 7
+        },
+        {
+          "Cost": 240,
+          "Damage": 18,
+          "Cooldown": 0.35,
+          "Range": 9
+        },
+        {
+          "Cost": 450,
+          "Damage": 32,
+          "Cooldown": 0.25,
+          "Range": 11
+        }
+      ],
+      "Circle": [
+        [{"Range": 7, "Fill": 0, "Color": [120, 220, 255]}],
+        [{"Range": 9, "Fill": 0, "Color": [120, 220, 255]}],
+        [{"Range": 11, "Fill": 0, "Color": [120, 220, 255]}]
+      ]
     }
   },
   "Enemy": {
