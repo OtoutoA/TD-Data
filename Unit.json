@@ -40,9 +40,49 @@
         [{"Range":10,"Fill":0,"Color":[255,255,255]}]
       ]
     },
+    "SecretNoob": {
+      "Name": "Noob",
+      "Image": "rbxassetid://138564453124450",
+      "Rarity": "Common",
+      "Tradable": true,
+      "Sellable": true,
+      "Value": 10,
+      "Max": 15,
+      "Distance":5,
+      "Type": [],
+      "Animation": {
+        "Idle": "rbxassetid://88681192262769",
+        "Attack": "rbxassetid://72561773873012"
+      },
+      "Upgrade": [
+        {
+          "Cost": 100,
+          "Damage": 15,
+          "Cooldown": 1,
+          "Range": 5
+        },
+        {
+          "Cost": 250,
+          "Damage": 35,
+          "Cooldown": 0.75,
+          "Range": 8
+        },
+        {
+          "Cost": 400,
+          "Damage": 50,
+          "Cooldown": 0.5,
+          "Range": 10
+        }
+      ],
+      "Circle": [
+        [{"Range":5,"Fill":0,"Color":[255,255,255]}],
+        [{"Range":8,"Fill":0,"Color":[255,255,255]}],
+        [{"Range":10,"Fill":0,"Color":[255,255,255]}]
+      ]
+    },
     "Bacon": {
       "Name": "Bacon",
-      "Image": "rbxassetid://0",
+      "Image": "rbxassetid://76261777940113",
       "Rarity": "Common",
       "Tradable": true,
       "Sellable": true,
