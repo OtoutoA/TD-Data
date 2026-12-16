@@ -192,6 +192,24 @@
       ]
     }
   },
+  "Crate":{
+    "BasicCrate":{
+      "Name":"Basic Crate",
+      "Image": "rbxassetid://72520411059806",
+      "Currency":{"Name":"Coin","Quantity":100},
+      "Sale": true,
+      "Pick": {}
+      
+    },
+    "MythicCrate":{
+      "Name":"Mythic Crate",
+      "Image": "rbxassetid://85071827270839",
+      "Currency":{"Name":"Coin","Quantity":900},
+      "Sale": true,
+      "Pick": {}
+      
+    }
+  },
   "Name": {
     "UnitType": {
       "AOE": "AOE",
