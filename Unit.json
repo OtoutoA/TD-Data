@@ -120,8 +120,8 @@
         [{"Range": 11, "Fill": 0, "Color": [255,255,255]}]
       ]
     },
-      "GreenBean": {
-      "Name": "GreenBean",
+    "GreenBean": {
+      "Name": "Green Bean",
       "Image": "rbxassetid://125745765861249",
       "Rarity": "Uncommon",
       "Tradable": true,
@@ -140,28 +140,28 @@
           "Damage": 35,
           "Cooldown": 1.8,
           "Range": 8,
-          "Radius": 3
+          "Radius": 1
         },
         {
           "Cost": 500,
           "Damage": 75,
           "Cooldown": 1.5,
           "Range": 10,
-          "Radius": 3
+          "Radius": 1
         },
         {
           "Cost": 950,
           "Damage": 145,
           "Cooldown": 1.25,
           "Range": 12,
-          "Radius": 4
+          "Radius": 2
         },
         {
           "Cost": 1650,
           "Damage": 260,
           "Cooldown": 1.0,
           "Range": 14,
-          "Radius": 5
+          "Radius": 3
         }
       ],
       "Circle": [
@@ -169,6 +169,60 @@
         [{"Range": 10, "Fill": 0, "Color": [255, 255, 255]}],
         [{"Range": 12, "Fill": 0, "Color": [255, 255, 255]}],
         [{"Range": 14, "Fill": 0, "Color": [255, 255, 255]}]
+      ]
+    },
+    "Guest": {
+      "Name": "Guest",
+      "Image": "rbxassetid://101750536115797",
+      "Rarity": "Uncommon",
+      "Tradable": true,
+      "Sellable": true,
+      "Value": 10,
+      "Max": 10,
+      "Distance": 7,
+      "Type": [],
+      "Animation": {
+        "Idle": "rbxassetid://88681192262769",
+        "Attack": "rbxassetid://72561773873012"
+      },
+      "Upgrade": [
+        {"Cost": 200, "Damage": 20, "Cooldown": 0.65, "Range": 8},
+        {"Cost": 420, "Damage": 42, "Cooldown": 0.55, "Range": 10},
+        {"Cost": 800, "Damage": 80, "Cooldown": 0.45, "Range": 12},
+        {"Cost": 1400, "Damage": 145, "Cooldown": 0.35, "Range": 14}
+      ],
+      "Circle": [
+        [{"Range": 8, "Fill": 0, "Color": [255, 255, 255]}],
+        [{"Range": 10, "Fill": 0, "Color": [255, 255, 255]}],
+        [{"Range": 12, "Fill": 0, "Color": [255, 255, 255]}],
+        [{"Range": 14, "Fill": 0, "Color": [255, 255, 255]}]
+      ]
+    },
+    "Shedletsky": {
+      "Name": "Shedletsky",
+      "Image": "rbxassetid://95844004469360",
+      "Rarity": "Rare",
+      "Tradable": true,
+      "Sellable": true,
+      "Value": 215,
+      "Max": 12,
+      "Distance": 6,
+      "Type": ["AOE"],
+      "Animation": {
+        "Idle": "rbxassetid://88681192262769",
+        "Attack": "rbxassetid://74846388944828"
+      },
+      "Upgrade": [
+        {"Cost": 400, "Damage": 45, "Cooldown": 2.0, "Range": 7, "Radius": 7},
+        {"Cost": 850, "Damage": 95, "Cooldown": 1.7, "Range": 9, "Radius": 9},
+        {"Cost": 1600, "Damage": 180, "Cooldown": 1.4, "Range": 11, "Radius": 11},
+        {"Cost": 2900, "Damage": 330, "Cooldown": 1.15, "Range": 13, "Radius": 13}
+      ],
+      "Circle": [
+        [{"Range": 7, "Fill": 0, "Color": [255, 255, 255]}],
+        [{"Range": 9, "Fill": 0, "Color": [255, 255, 255]}],
+        [{"Range": 11, "Fill": 0, "Color": [255, 255, 255]}],
+        [{"Range": 13, "Fill": 0, "Color": [255, 255, 255]}]
       ]
     }
   },
