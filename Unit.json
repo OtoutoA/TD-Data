@@ -368,8 +368,8 @@
       "Damage": 1,
       "Splash": 2,
       "Cooldown": 3,
-      "Radius":4,
-      "Range": 5
+      "Radius":5,
+      "Range": 6
     },
     "Rarity": {
       "Common": 1,
