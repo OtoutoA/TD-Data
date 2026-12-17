@@ -86,7 +86,7 @@
       "Rarity": "Common",
       "Tradable": true,
       "Sellable": true,
-      "Value": 25,
+      "Value": 5,
       "Max": 12,
       "Distance": 6,
       "Type": [],
@@ -115,9 +115,60 @@
         }
       ],
       "Circle": [
-        [{"Range": 7, "Fill": 0, "Color": [120, 220, 255]}],
-        [{"Range": 9, "Fill": 0, "Color": [120, 220, 255]}],
-        [{"Range": 11, "Fill": 0, "Color": [120, 220, 255]}]
+        [{"Range": 7, "Fill": 0, "Color": [255,255,255]}],
+        [{"Range": 9, "Fill": 0, "Color": [255,255,255]}],
+        [{"Range": 11, "Fill": 0, "Color": [255,255,255]}]
+      ]
+    },
+      "GreenBean": {
+      "Name": "GreenBean",
+      "Image": "rbxassetid://125745765861249",
+      "Rarity": "Uncommon",
+      "Tradable": true,
+      "Sellable": true,
+      "Value": 10,
+      "Max": 8,
+      "Distance": 7,
+      "Type": ["Splash"],
+      "Animation": {
+        "Idle": "rbxassetid://88681192262769",
+        "Attack": "rbxassetid://74846388944828"
+      },
+      "Upgrade": [
+        {
+          "Cost": 250,
+          "Damage": 35,
+          "Cooldown": 1.8,
+          "Range": 8,
+          "Radius": 3
+        },
+        {
+          "Cost": 500,
+          "Damage": 75,
+          "Cooldown": 1.5,
+          "Range": 10,
+          "Radius": 3
+        },
+        {
+          "Cost": 950,
+          "Damage": 145,
+          "Cooldown": 1.25,
+          "Range": 12,
+          "Radius": 4
+        },
+        {
+          "Cost": 1650,
+          "Damage": 260,
+          "Cooldown": 1.0,
+          "Range": 14,
+          "Radius": 5
+        }
+      ],
+      "Circle": [
+        [{"Range": 8, "Fill": 0, "Color": [255, 255, 255]}],
+        [{"Range": 10, "Fill": 0, "Color": [255, 255, 255]}],
+        [{"Range": 12, "Fill": 0, "Color": [255, 255, 255]}],
+        [{"Range": 14, "Fill": 0, "Color": [255, 255, 255]}]
       ]
     }
   },
