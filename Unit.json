@@ -271,6 +271,35 @@
         {"Cost": 1200,"Cash": 200},
         {"Cost": 2000, "Cash": 300}
       ]
+    },
+    "Guest1337": {
+      "Name": "Guest 1337",
+      "Image": "rbxassetid://0",
+      "Rarity": "Epic",
+      "Tradable": true,
+      "Sellable": true,
+      "Value": 40,
+      "Max": 10,
+      "Distance": 7,
+      "Type": [],
+      "Animation": {
+        "Idle": "rbxassetid://88681192262769",
+        "Attack": "rbxassetid://116061928544528"
+      },
+      "Upgrade": [
+        {"Cost": 400, "Damage": 200, "Cooldown": 1.2, "Range": 9},
+        {"Cost": 700, "Damage": 400, "Cooldown": 1.1, "Range": 11},
+        {"Cost": 1050, "Damage": 750, "Cooldown": 1.0, "Range": 13},
+        {"Cost": 1500, "Damage": 1150, "Cooldown": 0.9, "Range": 15},
+        {"Cost": 2000, "Damage": 1600, "Cooldown": 0.8, "Range": 17}
+      ],
+      "Circle": [
+        [{"Range": 9, "Fill": 0, "Color": [255, 255, 255]}],
+        [{"Range": 11, "Fill": 0, "Color": [255, 255, 255]}],
+        [{"Range": 13, "Fill": 0, "Color": [255, 255, 255]}],
+        [{"Range": 15, "Fill": 0, "Color": [255, 255, 255]}],
+        [{"Range": 17, "Fill": 0, "Color": [255, 255, 255]}]
+      ]
     }
   },
   "Enemy": {
