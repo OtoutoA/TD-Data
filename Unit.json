@@ -8,7 +8,7 @@
       "Sellable": false,
       "Value": 10,
       "Max": 15,
-      "Distance":5,
+      "Distance":3,
       "Type": [],
       "Animation": {
         "Idle": "rbxassetid://88681192262769",
@@ -48,7 +48,7 @@
       "Sellable": true,
       "Value": 10,
       "Max": 15,
-      "Distance":5,
+      "Distance":3,
       "Type": [],
       "Animation": {
         "Idle": "rbxassetid://88681192262769",
@@ -88,7 +88,7 @@
       "Sellable": true,
       "Value": 5,
       "Max": 12,
-      "Distance": 6,
+      "Distance": 3,
       "Type": [],
       "Animation": {
         "Idle": "rbxassetid://88681192262769",
@@ -128,7 +128,7 @@
       "Sellable": true,
       "Value": 10,
       "Max": 8,
-      "Distance": 7,
+      "Distance": 4,
       "Type": ["Splash"],
       "Animation": {
         "Idle": "rbxassetid://88681192262769",
@@ -206,7 +206,7 @@
       "Sellable": true,
       "Value": 20,
       "Max": 12,
-      "Distance": 6,
+      "Distance": 4,
       "Type": ["AOE"],
       "Animation": {
         "Idle": "rbxassetid://88681192262769",
@@ -233,7 +233,7 @@
       "Sellable": true,
       "Value": 20,
       "Max": 10,
-      "Distance": 8,
+      "Distance": 3,
       "Type": ["Splash"],
       "Animation": {
         "Idle": "rbxassetid://109746871088403",
@@ -259,7 +259,7 @@
       "Tradable": true,
       "Sellable": true,
       "Value": 20,
-      "Max": 4,
+      "Max": 3,
       "Distance": 5,
       "Type": ["Farm"],
       "Animation": {
@@ -280,7 +280,7 @@
       "Sellable": true,
       "Value": 40,
       "Max": 10,
-      "Distance": 7,
+      "Distance": 3,
       "Type": [],
       "Animation": {
         "Idle": "rbxassetid://88681192262769",
@@ -309,7 +309,7 @@
       "Sellable": true,
       "Value": 40,
       "Max": 10,
-      "Distance": 10,
+      "Distance": 4,
       "Type": ["Splash"],
       "Animation": {
         "Idle": "rbxassetid://88681192262769",
