@@ -266,10 +266,10 @@
         "Idle": "rbxassetid://81267242064617"
       },
       "Upgrade": [
-        {"Cost": 150, "Damage": 0, "Cooldown": 0, "Range": 0, "Cash": 50},
-        {"Cost": 500, "Damage": 0, "Cooldown": 0, "Range": 0, "Cash": 100},
-        {"Cost": 1200, "Damage": 0, "Cooldown": 0, "Range": 0, "Cash": 200},
-        {"Cost": 2000, "Damage": 0, "Cooldown": 0, "Range": 0, "Cash": 300}
+        {"Cost": 150, "Cash": 50},
+        {"Cost": 500,"Cash": 100},
+        {"Cost": 1200,"Cash": 200},
+        {"Cost": 2000, "Cash": 300}
       ]
     }
   },
