@@ -251,6 +251,26 @@
         [{"Range": 13, "Fill": 0, "Color": [255, 255, 255]}],
         [{"Range": 15, "Fill": 0, "Color": [255, 255, 255]}]
       ]
+    },
+    "Eliot": {
+      "Name": "Eliot",
+      "Image": "rbxassetid://136097065627415",
+      "Rarity": "Rare",
+      "Tradable": true,
+      "Sellable": true,
+      "Value": 100,
+      "Max": 4,
+      "Distance": 5,
+      "Type": ["Farm"],
+      "Animation": {
+        "Idle": "rbxassetid://81267242064617"
+      },
+      "Upgrade": [
+        {"Cost": 150, "Damage": 0, "Cooldown": 0, "Range": 0, "Cash": 50},
+        {"Cost": 500, "Damage": 0, "Cooldown": 0, "Range": 0, "Cash": 100},
+        {"Cost": 1200, "Damage": 0, "Cooldown": 0, "Range": 0, "Cash": 200},
+        {"Cost": 2000, "Damage": 0, "Cooldown": 0, "Range": 0, "Cash": 300}
+      ]
     }
   },
   "Enemy": {
