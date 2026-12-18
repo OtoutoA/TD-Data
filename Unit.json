@@ -258,7 +258,7 @@
       "Rarity": "Rare",
       "Tradable": true,
       "Sellable": true,
-      "Value": 100,
+      "Value": 20,
       "Max": 4,
       "Distance": 5,
       "Type": ["Farm"],
@@ -266,7 +266,7 @@
         "Idle": "rbxassetid://81267242064617"
       },
       "Upgrade": [
-        {"Cost": 150, "Cash": 50},
+        {"Cost": 100, "Cash": 50},
         {"Cost": 500,"Cash": 100},
         {"Cost": 1200,"Cash": 200},
         {"Cost": 2000, "Cash": 300}
