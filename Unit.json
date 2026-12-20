@@ -345,11 +345,11 @@
         "Attack": "rbxassetid://74846388944828"
       },
       "Upgrade": [
-        {"Cost": 400, "Damage": 150, "Cooldown": 1.8, "Range": 9, "Radius": 9},
-        {"Cost": 700, "Damage": 300, "Cooldown": 1.65, "Range": 11, "Radius": 11},
-        {"Cost": 1000, "Damage": 520, "Cooldown": 1.5, "Range": 13, "Radius": 13},
-        {"Cost": 1450, "Damage": 780, "Cooldown": 1.35, "Range": 15, "Radius": 15},
-        {"Cost": 1900, "Damage": 1080, "Cooldown": 1.2, "Range": 17, "Radius": 17}
+        {"Cost": 400, "Damage": 150, "Cooldown": 1.8, "Range": 9},
+        {"Cost": 700, "Damage": 300, "Cooldown": 1.65, "Range": 11},
+        {"Cost": 1000, "Damage": 520, "Cooldown": 1.5, "Range": 13},
+        {"Cost": 1450, "Damage": 780, "Cooldown": 1.35, "Range": 15},
+        {"Cost": 1900, "Damage": 1080, "Cooldown": 1.2, "Range": 17}
       ],
       "Circle": [
         [{"Range": 9, "Fill": 0, "Color": [19, 180, 255]}],
