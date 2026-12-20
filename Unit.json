@@ -279,7 +279,7 @@
       "Tradable": true,
       "Sellable": true,
       "Value": 40,
-      "Max": 10,
+      "Max": 12,
       "Distance": 3,
       "Type": [],
       "Animation": {
@@ -308,7 +308,7 @@
       "Tradable": true,
       "Sellable": true,
       "Value": 40,
-      "Max": 10,
+      "Max": 12,
       "Distance": 4,
       "Type": ["Splash"],
       "Animation": {
@@ -337,8 +337,8 @@
       "Tradable": true,
       "Sellable": true,
       "Value": 40,
-      "Max": 10,
-      "Distance": 8,
+      "Max": 12,
+      "Distance": 4,
       "Type": ["AOE"],
       "Animation": {
         "Idle": "rbxassetid://88681192262769",
