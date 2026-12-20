@@ -287,7 +287,7 @@
         "Attack": "rbxassetid://116061928544528"
       },
       "Upgrade": [
-        {"Cost": 400, "Damage": 200, "Cooldown": 1.2, "Range": 9},
+        {"Cost": 200, "Damage": 200, "Cooldown": 1.2, "Range": 9},
         {"Cost": 700, "Damage": 400, "Cooldown": 1.1, "Range": 11},
         {"Cost": 1050, "Damage": 750, "Cooldown": 1.0, "Range": 13},
         {"Cost": 1500, "Damage": 1150, "Cooldown": 0.9, "Range": 15},
@@ -316,7 +316,7 @@
         "Attack": "rbxassetid://97902433899662"
       },
       "Upgrade": [
-        {"Cost": 400, "Damage": 240, "Cooldown": 2.6, "Range": 12, "Radius": 2.5},
+        {"Cost": 500, "Damage": 240, "Cooldown": 2.6, "Range": 12, "Radius": 2.5},
         {"Cost": 650, "Damage": 480, "Cooldown": 2.4, "Range": 15, "Radius": 3},
         {"Cost": 950, "Damage": 850, "Cooldown": 2.2, "Range": 18, "Radius": 3.5},
         {"Cost": 1400, "Damage": 1300, "Cooldown": 2.0, "Range": 21, "Radius": 4},
@@ -345,11 +345,11 @@
         "Attack": "rbxassetid://74846388944828"
       },
       "Upgrade": [
-        {"Cost": 400, "Damage": 150, "Cooldown": 1.8, "Range": 9},
-        {"Cost": 700, "Damage": 300, "Cooldown": 1.65, "Range": 11},
-        {"Cost": 1000, "Damage": 520, "Cooldown": 1.5, "Range": 13},
-        {"Cost": 1450, "Damage": 780, "Cooldown": 1.35, "Range": 15},
-        {"Cost": 1900, "Damage": 1080, "Cooldown": 1.2, "Range": 17}
+        {"Cost": 300, "Damage": 150, "Cooldown": 1.8, "Range": 9,"Angle": 100},
+        {"Cost": 700, "Damage": 300, "Cooldown": 1.65, "Range": 11,"Angle": 100},
+        {"Cost": 1000, "Damage": 520, "Cooldown": 1.5, "Range": 13,"Angle": 100},
+        {"Cost": 1450, "Damage": 780, "Cooldown": 1.35, "Range": 15,"Angle": 100},
+        {"Cost": 1900, "Damage": 1080, "Cooldown": 1.2, "Range": 17,"Angle": 100}
       ],
       "Circle": [
         [{"Range": 9, "Fill": 0, "Color": [19, 180, 255]}],
