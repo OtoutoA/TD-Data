@@ -352,11 +352,11 @@
         {"Cost": 1900, "Damage": 1080, "Cooldown": 1.2, "Range": 17,"Angle": 100}
       ],
       "Circle": [
-        [{"Range": 9, "Fill": 0, "Color": [19, 180, 255]}],
-        [{"Range": 11, "Fill": 0, "Color": [19, 180, 255]}],
-        [{"Range": 13, "Fill": 0, "Color": [19, 180, 255]}],
-        [{"Range": 15, "Fill": 0, "Color": [19, 180, 255]}],
-        [{"Range": 17, "Fill": 0, "Color": [19, 180, 255]}]
+        [{"Range": 9, "Fill": 100, "Color": [19, 180, 255]}],
+        [{"Range": 11, "Fill": 100, "Color": [19, 180, 255]}],
+        [{"Range": 13, "Fill": 100, "Color": [19, 180, 255]}],
+        [{"Range": 15, "Fill": 100, "Color": [19, 180, 255]}],
+        [{"Range": 17, "Fill": 100, "Color": [19, 180, 255]}]
       ]
     }
   },
