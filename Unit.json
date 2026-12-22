@@ -87,7 +87,7 @@
       "Tradable": true,
       "Sellable": true,
       "Value": 5,
-      "Max": 12,
+      "Max": 15,
       "Distance": 3,
       "Type": [],
       "Animation": {
@@ -127,7 +127,7 @@
       "Tradable": true,
       "Sellable": true,
       "Value": 10,
-      "Max": 8,
+      "Max": 15,
       "Distance": 4,
       "Type": ["Splash"],
       "Animation": {
@@ -178,7 +178,7 @@
       "Tradable": true,
       "Sellable": true,
       "Value": 10,
-      "Max": 10,
+      "Max": 15,
       "Distance": 7,
       "Type": [],
       "Animation": {
@@ -205,7 +205,7 @@
       "Tradable": true,
       "Sellable": true,
       "Value": 20,
-      "Max": 12,
+      "Max": 15,
       "Distance": 4,
       "Type": ["AOE"],
       "Animation": {
@@ -232,7 +232,7 @@
       "Tradable": true,
       "Sellable": true,
       "Value": 20,
-      "Max": 10,
+      "Max": 15,
       "Distance": 3,
       "Type": ["Splash"],
       "Animation": {
@@ -259,7 +259,7 @@
       "Tradable": true,
       "Sellable": true,
       "Value": 20,
-      "Max": 3,
+      "Max": 4,
       "Distance": 5,
       "Type": ["Farm"],
       "Animation": {
@@ -279,7 +279,7 @@
       "Tradable": true,
       "Sellable": true,
       "Value": 40,
-      "Max": 12,
+      "Max": 15,
       "Distance": 3,
       "Type": [],
       "Animation": {
@@ -337,7 +337,7 @@
       "Tradable": true,
       "Sellable": true,
       "Value": 40,
-      "Max": 12,
+      "Max": 15,
       "Distance": 4,
       "Type": ["AOE"],
       "Animation": {
@@ -357,6 +357,35 @@
         [{"Range": 13, "Fill": 100, "Color": [19, 180, 255]}],
         [{"Range": 15, "Fill": 100, "Color": [19, 180, 255]}],
         [{"Range": 17, "Fill": 100, "Color": [19, 180, 255]}]
+      ]
+    },
+    "Guest666": {
+      "Name": "Guest 666",
+      "Image": "rbxassetid://104173273295074",
+      "Rarity": "Legendary",
+      "Tradable": true,
+      "Sellable": true,
+      "Value": 80,
+      "Max": 15,
+      "Distance": 4,
+      "Type": [],
+      "Animation": {
+        "Idle": "rbxassetid://88681192262769",
+        "Attack": "rbxassetid://88325535509487"
+      },
+      "Upgrade": [
+        {"Cost": 800, "Damage": 500, "Cooldown": 1.1, "Range": 13},
+        {"Cost": 1300, "Damage": 1000, "Cooldown": 1.0, "Range": 16},
+        {"Cost": 2000, "Damage": 1700, "Cooldown": 0.9, "Range": 19},
+        {"Cost": 3000, "Damage": 2550, "Cooldown": 0.8, "Range": 22},
+        {"Cost": 4100, "Damage": 3500, "Cooldown": 0.7, "Range": 25}
+      ],
+      "Circle": [
+        [{"Range": 13, "Fill": 0, "Color": [255, 255, 255]}],
+        [{"Range": 16, "Fill": 0, "Color": [255, 255, 255]}],
+        [{"Range": 19, "Fill": 0, "Color": [255, 255, 255]}],
+        [{"Range": 22, "Fill": 0, "Color": [255, 255, 255]}],
+        [{"Range": 25, "Fill": 0, "Color": [255, 255, 255]}]
       ]
     }
   },
@@ -504,7 +533,7 @@
         }
       },
       "Difficulty": [
-        {"Name": "Easy","Image":"rbxassetid://133624341730455","Reccommended":"Common","Reward":[{"Name":"Coin","Quantity":100}]},
+        {"Name": "Easy","Image":"rbxassetid://133624341730455","Reccommended":"Common","Reward":[{"Type": "Currency","Name":"Coin","Quantity":100}]},
         {"Name": "Normal","Image":"","Reccommended":"Uncommon","Reward":[{"Name":"Coin","Quantity":200}]},
         {"Name": "Hard","Image":"","Reccommended":"Epic","Reward":[{"Name":"Coin","Quantity":300}]},
         {"Name": "Crazy","Image":"","Reccommended":"Legendary","Reward":[{"Name":"Coin","Quantity":600}]}
