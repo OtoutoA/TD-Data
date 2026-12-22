@@ -534,9 +534,9 @@
       },
       "Difficulty": [
         {"Name": "Easy","Image":"rbxassetid://133624341730455","Reccommended":"Common","Reward":[{"Type": "Currency","Name":"Coin","Quantity":100}]},
-        {"Name": "Normal","Image":"","Reccommended":"Uncommon","Reward":[{"Name":"Coin","Quantity":200}]},
-        {"Name": "Hard","Image":"","Reccommended":"Epic","Reward":[{"Name":"Coin","Quantity":300}]},
-        {"Name": "Crazy","Image":"","Reccommended":"Legendary","Reward":[{"Name":"Coin","Quantity":600}]}
+        {"Name": "Normal","Image":"","Reccommended":"Uncommon","Reward":[{"Type": "Currency","Name":"Coin","Quantity":200}]},
+        {"Name": "Hard","Image":"","Reccommended":"Epic","Reward":[{"Type": "Currency","Name":"Coin","Quantity":300}]},
+        {"Name": "Crazy","Image":"","Reccommended":"Legendary","Reward":[{"Type": "Currency","Name":"Coin","Quantity":600}]}
       ]
     }
   },
