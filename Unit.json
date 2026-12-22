@@ -374,7 +374,7 @@
         "Attack": "rbxassetid://88325535509487"
       },
       "Upgrade": [
-        {"Cost": 800, "Damage": 500, "Cooldown": 1.1, "Range": 13},
+        {"Cost": 350, "Damage": 500, "Cooldown": 1.1, "Range": 13},
         {"Cost": 1300, "Damage": 1000, "Cooldown": 1.0, "Range": 16},
         {"Cost": 2000, "Damage": 1700, "Cooldown": 0.9, "Range": 19},
         {"Cost": 3000, "Damage": 2550, "Cooldown": 0.8, "Range": 22},
