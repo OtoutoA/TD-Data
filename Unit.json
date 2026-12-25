@@ -416,6 +416,27 @@
         [{"Range": 16, "Fill": 100, "Color": [19, 180, 255]}],
         [{"Range": 18, "Fill": 100, "Color": [19, 180, 255]}]
       ]
+    },
+    "Builderman": {
+      "Name": "Builderman",
+      "Image": "rbxassetid://108017312410349",
+      "Rarity": "Legendary",
+      "Tradable": true,
+      "Sellable": true,
+      "Value": 80,
+      "Max": 4,
+      "Distance": 4,
+      "Type": ["Spawner"],
+      "Animation": {
+        "Idle": "rbxassetid://88681192262769"
+      },
+      "Upgrade": [
+        {"Cost": 800,"Cooldown": 5.0,"AllyHealth": 1250},
+        {"Cost": 1300,"Cooldown": 4.5, "AllyHealth": 2450},
+        {"Cost": 2000,"Cooldown": 4.0,"AllyHealth": 4200},
+        {"Cost": 2900,"Cooldown": 3.5,"AllyHealth": 6400},
+        {"Cost": 3800,"Cooldown": 3.0,"AllyHealth": 9000}
+      ]
     }
   },
   "Enemy": {
